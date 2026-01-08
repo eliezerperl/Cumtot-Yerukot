@@ -1,27 +1,29 @@
-<div class="bg-white rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 overflow-hidden border border-gray-100 group h-full flex flex-col">
+<div class="bg-surface rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden border border-theme group h-full flex flex-col">
 
-  <div class="relative h-64 bg-gray-200 overflow-hidden">
+  <div class="relative h-64 bg-gray-100 dark:bg-gray-800 overflow-hidden">
     <img [src]="soldier.photoUrl || 'assets/images/placeholder.jpg'"
-         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90 group-hover:opacity-100"
          alt="Photo of {{soldier.firstName}}">
 
-    <div class="absolute bottom-0 left-0 bg-green-700 text-white text-xs font-bold px-3 py-1 rounded-tr-lg">
+    <div class="absolute top-4 right-4 bg-black/60 backdrop-blur-md text-white text-xs font-bold px-3 py-1 rounded-full border border-white/20">
       {{ soldier.rank }}
     </div>
   </div>
 
-  <div class="p-5 flex-grow flex flex-col">
-    <h3 class="text-lg font-bold text-gray-900 mb-1">
-      {{ soldier.firstName }} {{ soldier.lastName }}
-    </h3>
-    <p class="text-green-600 text-sm font-medium mb-3">{{ soldier.unit }}</p>
+  <div class="p-6 flex-grow flex flex-col">
+    <div class="mb-4">
+      <p class="text-primary text-xs font-bold uppercase tracking-wider mb-1">{{ soldier.unit }}</p>
+      <h3 class="text-xl font-bold text-main">
+        {{ soldier.firstName }} {{ soldier.lastName }}
+      </h3>
+    </div>
 
-    <p class="text-gray-500 text-sm line-clamp-3 mb-4 flex-grow">
+    <p class="text-muted text-sm line-clamp-3 mb-6 flex-grow leading-relaxed">
       {{ soldier.story }}
     </p>
 
     <a routerLink="/soldier/{{soldier.id}}"
-       class="block w-full text-center border border-gray-300 text-gray-700 font-semibold py-2 rounded-lg hover:bg-gray-50 transition-colors cursor-pointer">
+       class="block w-full text-center border border-theme text-main font-semibold py-3 rounded-xl hover:bg-primary hover:text-white hover:border-transparent transition-all active:scale-95">
       Light a Candle 🕯️
     </a>
   </div>

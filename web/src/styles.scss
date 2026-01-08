@@ -1,3 +1,60 @@
-@use 'tailwindcss';
+@use "tailwindcss";
 
+/* 1. DEFINE THE VARIABLES (The Source of Truth) */
+@theme {
+  /* Colors */
+  --color-primary: #15803d;      /* Green-700 (Magav Green) */
+  --color-primary-hover: #166534; /* Green-800 */
+
+  --color-bg-main: #f8fafc;       /* Slate-50 (Light Background) */
+  --color-bg-surface: #ffffff;    /* White (Cards/Nav) */
+  --color-text-main: #0f172a;     /* Slate-900 (Headings) */
+  --color-text-muted: #64748b;    /* Slate-500 (Subtitles) */
+  --color-border: #e2e8f0;        /* Slate-200 */
+
+  /* Animations */
+  --animate-fade-in-up: fadeInUp 0.8s ease-out forwards;
+}
+
+/* 2. DARK MODE OVERRIDES */
 @variant dark (&:where(.dark, .dark *));
+
+.dark {
+  /* When dark mode is active, we swap the values */
+  --color-primary: #22c55e;       /* Green-500 (Brighter for dark mode) */
+  --color-primary-hover: #4ade80; /* Green-400 */
+
+  --color-bg-main: #020617;       /* Slate-950 (Deep Black) */
+  --color-bg-surface: #0f172a;    /* Slate-900 (Dark Cards) */
+  --color-text-main: #f8fafc;     /* Slate-50 (White text) */
+  --color-text-muted: #94a3b8;    /* Slate-400 */
+  --color-border: #1e293b;        /* Slate-800 */
+}
+
+/* 3. UTILITY CLASSES (So we can use them in HTML) */
+.bg-surface { background-color: var(--color-bg-surface); }
+.bg-main    { background-color: var(--color-bg-main); }
+
+.text-main    { color: var(--color-text-main); }
+.text-muted   { color: var(--color-text-muted); }
+
+.border-theme { border-color: var(--color-border); }
+
+/* 4. CUSTOM ANIMATIONS */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-enter {
+  animation: var(--animate-fade-in-up);
+}
+
+/* Glass Effect */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+}
+.dark .glass {
+  background: rgba(15, 23, 42, 0.7);
+}

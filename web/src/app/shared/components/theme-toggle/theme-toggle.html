@@ -1,8 +1,8 @@
 <button
   (click)="themeService.toggle()"
   class="p-2 rounded-full transition-colors duration-200
-         hover:bg-gray-100 dark:hover:bg-gray-700
-         text-gray-500 dark:text-gray-400"
+         text-muted hover:text-primary
+         hover:bg-gray-100 dark:hover:bg-gray-800"
   aria-label="Toggle Dark Mode">
 
   @if (themeService.darkMode()) {

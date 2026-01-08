@@ -5,7 +5,7 @@ import { Injectable, signal } from '@angular/core';
 })
 export class ThemeService {
   // We use a Signal to track the state (Easy to use in templates)
-  darkMode = signal<boolean>(false);
+  darkMode = signal<boolean>(true);
 
   constructor() {
     this.initializeTheme();
