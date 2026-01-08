@@ -40,17 +40,21 @@
     </div>
 
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-      <app-soldier-card
-        *ngFor="let soldier of filteredSoldiers"
-        [soldier]="soldier"
-      >
-      </app-soldier-card>
+      @for (soldier of filteredSoldiers; track soldier.id) {
+      <app-soldier-card [soldier]="soldier"></app-soldier-card>
+      }
     </div>
 
-    <div *ngIf="filteredSoldiers.length === 0" class="text-center py-20">
+    @if (filteredSoldiers.length === 0) {
+    <div class="text-center py-20">
       <div class="text-6xl mb-4">🕊️</div>
-      <h3 class="text-xl font-medium text-gray-900">No soldiers found</h3>
-      <p class="text-gray-500">Try adjusting your search terms.</p>
+      <h3 class="text-xl font-medium text-gray-900 dark:text-white">
+        No soldiers found
+      </h3>
+      <p class="text-gray-500 dark:text-gray-400">
+        Try adjusting your search terms.
+      </p>
     </div>
+    }
   </div>
 </div>
