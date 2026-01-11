@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { RouterModule } from '@angular/router';
 import { ThemeToggle } from '../../shared/components/theme-toggle/theme-toggle';
 
@@ -11,5 +11,16 @@ import { ThemeToggle } from '../../shared/components/theme-toggle/theme-toggle';
   styleUrl: './public-layout.scss',
 })
 export class PublicLayout {
+// 1. Create a signal for the menu state
+isMobileMenuOpen = signal(false);
 
+// 2. Toggle function
+toggleMobileMenu() {
+  this.isMobileMenuOpen.update(value => !value);
+}
+
+// 3. Close function (used when a link is clicked)
+closeMobileMenu() {
+  this.isMobileMenuOpen.set(false);
+}
 }
