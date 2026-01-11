@@ -3,8 +3,14 @@
     "TITLE": "Magav Memorial",
     "HOME": "Home",
     "HALL_OF_HEROES": "Hall of Heroes",
-    "OUR_MISSION": "Our Mission",
+    "ASSOCIATION": "The Association",
+    "CHAIRMAN": "Chairman's Word",
+    "EVENTS": "Events",
+    "ACTIVITY": "Our Activity",
+    "HERITAGE": "Heritage Center",
+    "CONTACT": "Contact Us",
     "STAFF_LOGIN": "Staff Login",
+    "SIGN_UP": "Sign Up",
     "DONATE": "Donate"
   },
 
@@ -26,7 +32,7 @@
     "HERO_TITLE_HIGHLIGHT": "Guardians of Israel",
     "HERO_SUBTITLE": "A digital sanctuary for the Border Police heroes. Read their stories, cherish their memory, and keep their flame alive.",
     "BUTTON_FIND": "Find a Soldier",
-    "BUTTON_CANDLE": "Light a Candle 🕯️",
+    "BUTTON_CANDLE": "Light a Candle ",
     "LATEST_STORIES_TITLE": "Their Stories",
     "LATEST_STORIES_SUBTITLE": "Recently added memorials",
     "VIEW_ALL": "View All →"

@@ -1,0 +1,57 @@
+.mobile-link {
+  display: block;
+  padding: 1rem;               /* p-4 */
+  border-radius: 0.75rem;      /* rounded-xl */
+  font-size: 1rem;
+  font-weight: 500;
+  color: #6b7280;              /* Gray-500 (Muted) */
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+
+  &:hover {
+    color: #16a34a;            /* Green-600 (Primary) */
+    background-color: #f3f4f6; /* Gray-100 */
+  }
+}
+
+/* 2. Indented Sub-Link Style */
+.mobile-sublink {
+  display: block;
+  padding: 0.75rem 1rem;       /* py-3 px-4 */
+  border-top-right-radius: 0.75rem;
+  border-bottom-right-radius: 0.75rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #6b7280;              /* Gray-500 */
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+
+  &:hover {
+    color: #16a34a;
+    background-color: #f3f4f6;
+  }
+}
+
+/* 3. Active State (Selected Link) */
+.active-link {
+  background-color: rgba(22, 163, 74, 0.1); /* Primary with 10% opacity */
+  color: #16a34a;                           /* Primary Green */
+  font-weight: 700;
+}
+
+/* --- Dark Mode Support --- */
+/* This detects if the parent HTML tag has class="dark" */
+:host-context(.dark) {
+  .mobile-link, .mobile-sublink {
+    color: #9ca3af;            /* Gray-400 */
+
+    &:hover {
+      background-color: #1f2937; /* Gray-800 */
+    }
+  }
+
+  .active-link {
+    background-color: rgba(22, 163, 74, 0.2);
+    color: #4ade80;            /* Lighter Green for Dark Mode */
+  }
+}

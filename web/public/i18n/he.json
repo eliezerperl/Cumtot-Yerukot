@@ -3,8 +3,14 @@
     "TITLE": "הנצחת מג״ב",
     "HOME": "דף הבית",
     "HALL_OF_HEROES": "היכל הגבורה",
-    "OUR_MISSION": "המשימה שלנו",
+    "ASSOCIATION": "העמותה",
+    "CHAIRMAN": "דבר ראש העמותה",
+    "EVENTS": "אירועי העמותה",
+    "ACTIVITY": "עשיית העמותה",
+    "HERITAGE": "בית מורשת",
+    "CONTACT": "יצירת קשר",
     "STAFF_LOGIN": "כניסת צוות",
+    "SIGN_UP": "הרשמה",
     "DONATE": "תרומה"
   },
 
@@ -26,7 +32,7 @@
     "HERO_TITLE_HIGHLIGHT": "שומרי ישראל",
     "HERO_SUBTITLE": "משכן דיגיטלי לזכרם של גיבורי משמר הגבול. קראו את סיפורם, הוקירו את זכרם ושימרו על הגחלת.",
     "BUTTON_FIND": "חיפוש גיבורים",
-    "BUTTON_CANDLE": "הדלק נר 🕯️",
+    "BUTTON_CANDLE": "הדלק נר",
     "LATEST_STORIES_TITLE": "הסיפורים שלהם",
     "LATEST_STORIES_SUBTITLE": "הנצחות שנוספו לאחרונה",
     "VIEW_ALL": "לכל הסיפורים ←"
@@ -43,7 +49,7 @@
   },
 
   "SOLDIER_CARD": {
-    "LIGHT_CANDLE_ACTION": "הדלק נר 🕯️"
+    "LIGHT_CANDLE_ACTION": "הדלק נר"
   },
 
   "THEME": {
