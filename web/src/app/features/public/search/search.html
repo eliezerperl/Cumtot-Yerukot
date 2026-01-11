@@ -1,32 +1,55 @@
-<div class="min-h-screen py-12 bg-main animate-enter">
+<div
+  class="min-h-screen py-12 bg-main animate-enter transition-colors duration-700 ease-in-out"
+>
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
     <div class="text-center mb-12">
-      <h1 class="text-4xl font-extrabold text-main mb-4">Hall of Heroes</h1>
+      <h1 class="text-4xl font-extrabold text-main mb-4">
+        {{ 'SEARCH.TITLE' | transloco }}
+      </h1>
       <p class="text-lg text-muted max-w-2xl mx-auto">
-        Search by name or unit to honor those who served.
+        {{ 'SEARCH.SUBTITLE' | transloco }}
       </p>
     </div>
 
-    <div class="glass p-4 rounded-2xl shadow-lg border border-theme mb-10 max-w-4xl mx-auto">
+    <div
+      class="glass p-4 rounded-2xl shadow-lg border border-theme mb-10 max-w-4xl mx-auto transition-colors duration-700"
+    >
       <div class="flex flex-col md:flex-row gap-4">
-
         <div class="flex-grow relative">
-          <input type="text"
-                 [(ngModel)]="searchTerm"
-                 placeholder="Search by name..."
-                 class="w-full bg-surface text-main border border-theme rounded-xl px-4 py-3 pl-10 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all placeholder-gray-400">
-          <svg class="w-5 h-5 text-muted absolute left-3 top-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+          <input
+            type="text"
+            [(ngModel)]="searchTerm"
+            [placeholder]="'SEARCH.PLACEHOLDER_NAME' | transloco"
+            class="w-full bg-surface text-main border border-theme rounded-xl px-4 py-3 ps-10 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all placeholder-gray-400"
+          />
+
+          <svg
+            class="w-5 h-5 text-muted absolute top-3.5 start-3"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+            ></path>
+          </svg>
         </div>
 
         <div class="w-full md:w-64">
-          <select [(ngModel)]="selectedUnit"
-                  class="w-full bg-surface text-main border border-theme rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-primary cursor-pointer">
-            <option value="All">All Units</option>
-            <option value="Yamas">Yamas</option>
-            <option value="Magav Jerusalem">Magav Jerusalem</option>
-            <option value="Matilan">Matilan</option>
-            <option value="Magav South">Magav South</option>
+          <select
+            [(ngModel)]="selectedUnit"
+            class="w-full bg-surface text-main border border-theme rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-primary cursor-pointer"
+          >
+            <option value="All">
+              {{ 'SEARCH.OPTION_ALL_UNITS' | transloco }}
+            </option>
+
+            @for (unit of uniqueUnits; track unit) {
+            <option [value]="unit">{{ unit }}</option>
+            }
           </select>
         </div>
       </div>
@@ -34,16 +57,20 @@
 
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
       @for (soldier of filteredSoldiers; track soldier.id) {
-        <app-soldier-card [soldier]="soldier"></app-soldier-card>
+      <app-soldier-card [soldier]="soldier"></app-soldier-card>
       }
     </div>
 
     @if (filteredSoldiers.length === 0) {
-      <div class="text-center py-20 bg-surface rounded-3xl border border-theme border-dashed mt-8">
-        <div class="text-6xl mb-4 grayscale opacity-50">🕊️</div>
-        <h3 class="text-xl font-medium text-main">No soldiers found</h3>
-        <p class="text-muted">Try adjusting your search terms.</p>
-      </div>
+    <div
+      class="text-center py-20 bg-surface rounded-3xl border border-theme border-dashed mt-8 transition-colors duration-700"
+    >
+      <div class="text-6xl mb-4 grayscale opacity-50">🕊️</div>
+      <h3 class="text-xl font-medium text-main">
+        {{ 'SEARCH.EMPTY_STATE_TITLE' | transloco }}
+      </h3>
+      <p class="text-muted">{{ 'SEARCH.EMPTY_STATE_SUBTITLE' | transloco }}</p>
+    </div>
     }
   </div>
 </div>

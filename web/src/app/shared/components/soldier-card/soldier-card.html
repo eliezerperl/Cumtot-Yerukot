@@ -1,11 +1,11 @@
 <div class="bg-surface rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden border border-theme group h-full flex flex-col">
 
   <div class="relative h-64 bg-gray-100 dark:bg-gray-800 overflow-hidden">
-    <img [src]="soldier.photoUrl || 'assets/images/placeholder.jpg'"
+    <img [src]="soldier.photoUrl || '/images/placeholder.jpg'"
          class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90 group-hover:opacity-100"
          alt="Photo of {{soldier.firstName}}">
 
-    <div class="absolute top-4 right-4 bg-black/60 backdrop-blur-md text-white text-xs font-bold px-3 py-1 rounded-full border border-white/20">
+    <div class="absolute top-4 left-4 bg-black/60 backdrop-blur-md text-white text-xs font-bold px-3 py-1 rounded-full border border-white/20">
       {{ soldier.rank }}
     </div>
   </div>
@@ -24,7 +24,7 @@
 
     <a routerLink="/soldier/{{soldier.id}}"
        class="block w-full text-center border border-theme text-main font-semibold py-3 rounded-xl hover:bg-primary hover:text-white hover:border-transparent transition-all active:scale-95">
-      Light a Candle 🕯️
+       {{ 'SOLDIER_CARD.LIGHT_CANDLE_ACTION' | transloco }}
     </a>
   </div>
 </div>

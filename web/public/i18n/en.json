@@ -1,0 +1,48 @@
+{
+  "NAV": {
+    "TITLE": "Magav Memorial",
+    "HOME": "Home",
+    "HALL_OF_HEROES": "Hall of Heroes",
+    "OUR_MISSION": "Our Mission",
+    "STAFF_LOGIN": "Staff Login",
+    "DONATE": "Donate"
+  },
+
+  "FOOTER": {
+    "ABOUT_TITLE": "Magav Memorial",
+    "ABOUT_TEXT": "Preserving the legacy of the brave men and women of the Israel Border Police. We remember them, always.",
+    "QUICK_LINKS_TITLE": "Quick Links",
+    "LINK_SEARCH": "Search Database",
+    "LINK_CANDLE": "Light a Candle",
+    "LINK_CONTACT": "Contact Families",
+    "SUPPORT_TITLE": "Support the Cause",
+    "CONTRIBUTE_BUTTON": "Make a Contribution",
+    "COPYRIGHT": "© 2026 Magav Memorial. Built with respect."
+  },
+
+  "HOME": {
+    "HERO_BADGE": "Lest We Forget",
+    "HERO_TITLE_PREFIX": "Honoring the",
+    "HERO_TITLE_HIGHLIGHT": "Guardians of Israel",
+    "HERO_SUBTITLE": "A digital sanctuary for the Border Police heroes. Read their stories, cherish their memory, and keep their flame alive.",
+    "BUTTON_FIND": "Find a Soldier",
+    "BUTTON_CANDLE": "Light a Candle 🕯️",
+    "LATEST_STORIES_TITLE": "Their Stories",
+    "LATEST_STORIES_SUBTITLE": "Recently added memorials",
+    "VIEW_ALL": "View All →"
+  },
+
+  "SEARCH": {
+    "TITLE": "Hall of Heroes",
+    "SUBTITLE": "Search by name or unit to honor those who served.",
+    "PLACEHOLDER_NAME": "Search by name...",
+    "LABEL_UNIT": "Unit",
+    "OPTION_ALL_UNITS": "All Units",
+    "EMPTY_STATE_TITLE": "No soldiers found",
+    "EMPTY_STATE_SUBTITLE": "Try adjusting your search terms."
+  },
+
+  "SOLDIER_CARD": {
+    "LIGHT_CANDLE_ACTION": "Light a Candle"
+  }
+}

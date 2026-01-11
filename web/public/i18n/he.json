@@ -1,0 +1,52 @@
+{
+  "NAV": {
+    "TITLE": "הנצחת מג״ב",
+    "HOME": "דף הבית",
+    "HALL_OF_HEROES": "היכל הגבורה",
+    "OUR_MISSION": "המשימה שלנו",
+    "STAFF_LOGIN": "כניסת צוות",
+    "DONATE": "תרומה"
+  },
+
+  "FOOTER": {
+    "ABOUT_TITLE": "הנצחת מג״ב",
+    "ABOUT_TEXT": "משמרים את מורשתם של הגברים והנשים האמיצים של משמר הגבול. נזכור אותם תמיד.",
+    "QUICK_LINKS_TITLE": "קישורים מהירים",
+    "LINK_SEARCH": "חיפוש במאגר",
+    "LINK_CANDLE": "הדלקת נר",
+    "LINK_CONTACT": "יצירת קשר עם המשפחות",
+    "SUPPORT_TITLE": "תמכו במטרה",
+    "CONTRIBUTE_BUTTON": "הרם תרומה",
+    "COPYRIGHT": "© 2026 הנצחת מג״ב. נבנה בכבוד."
+  },
+
+  "HOME": {
+    "HERO_BADGE": "נזכור ולא נשכח",
+    "HERO_TITLE_PREFIX": "מוקירים את",
+    "HERO_TITLE_HIGHLIGHT": "שומרי ישראל",
+    "HERO_SUBTITLE": "משכן דיגיטלי לזכרם של גיבורי משמר הגבול. קראו את סיפורם, הוקירו את זכרם ושימרו על הגחלת.",
+    "BUTTON_FIND": "חיפוש גיבורים",
+    "BUTTON_CANDLE": "הדלק נר 🕯️",
+    "LATEST_STORIES_TITLE": "הסיפורים שלהם",
+    "LATEST_STORIES_SUBTITLE": "הנצחות שנוספו לאחרונה",
+    "VIEW_ALL": "לכל הסיפורים ←"
+  },
+
+  "SEARCH": {
+    "TITLE": "היכל הגבורה",
+    "SUBTITLE": "חפשו לפי שם או יחידה כדי להוקיר את אלו ששירתו.",
+    "PLACEHOLDER_NAME": "חיפוש לפי שם...",
+    "LABEL_UNIT": "יחידה",
+    "OPTION_ALL_UNITS": "כל היחידות",
+    "EMPTY_STATE_TITLE": "לא נמצאו תוצאות",
+    "EMPTY_STATE_SUBTITLE": "נסו לשנות את מונחי החיפוש."
+  },
+
+  "SOLDIER_CARD": {
+    "LIGHT_CANDLE_ACTION": "הדלק נר 🕯️"
+  },
+
+  "THEME": {
+    "TOGGLE_LABEL": "שינוי מצב כהה/בהיר"
+  }
+}

@@ -1,13 +1,13 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { SoldierCard } from '../../../shared/components/soldier-card/soldier-card';
+import { SHARED_IMPORTS } from '../../../shared/shared.imports';
 
 @Component({
   selector: 'app-search',
   standalone: true,
-  imports: [CommonModule, FormsModule, SoldierCard],
-  templateUrl: './search.html'
+  imports: [SHARED_IMPORTS, FormsModule, SoldierCard],
+  templateUrl: './search.html',
 })
 export class Search {
   searchTerm: string = '';
@@ -15,16 +15,58 @@ export class Search {
 
   // Dummy Data
   soldiers = [
-    { id: 1, firstName: 'Israel', lastName: 'Israeli', rank: 'St.-Sgt.', unit: 'Yamas', photoUrl: '', story: 'Israel was the heart of his team, always smiling...' },
-    { id: 2, firstName: 'Israel', lastName: 'Israeli', rank: 'Supt.', unit: 'Magav Jerusalem', photoUrl: '', story: 'Israel defended the gates of the Old City...' },
-    { id: 3, firstName: 'Israel', lastName: 'Israeli', rank: 'Ch. Supt.', unit: 'Matilan', photoUrl: '', story: 'Israel served for 20 years with distinction...' },
-    { id: 4, firstName: 'Israel', lastName: 'Israeli', rank: 'St.-Sgt.', unit: 'Magav South', photoUrl: '', story: 'Israel saved her friends during the operation...' },
+    {
+      id: 1,
+      firstName: 'א',
+      lastName: 'א',
+      rank: 'סמ״ר',
+      unit: 'ימ״ס',
+      photoUrl: '',
+      story: 'סיפורו',
+    },
+    {
+      id: 2,
+      firstName: 'א',
+      lastName: 'א',
+      rank: 'רפ״ק',
+      unit: 'מג״ב ירושלים',
+      photoUrl: '',
+      story: 'סיפורו',
+    },
+    {
+      id: 3,
+      firstName: 'א',
+      lastName: 'א',
+      rank: 'סנ״צ',
+      unit: 'מתיל״ן',
+      photoUrl: '',
+      story: 'סיפורו',
+    },
+    {
+      id: 4,
+      firstName: 'א',
+      lastName: 'א',
+      rank: 'סמ״ר',
+      unit: 'מג״ב דרום',
+      photoUrl: '',
+      story: 'סיפורו',
+    },
   ];
 
+  get uniqueUnits(): string[] {
+    // 1. Map: Get just the unit names (['ימ״ס', 'מג״ב ירושלים', ...])
+    // 2. Set: Removes duplicates
+    // 3. [...]: Converts it back to an array
+    return [...new Set(this.soldiers.map(s => s.unit))];
+  }
+
   get filteredSoldiers() {
-    return this.soldiers.filter(s => {
-      const matchesSearch = (s.firstName + ' ' + s.lastName).toLowerCase().includes(this.searchTerm.toLowerCase());
-      const matchesUnit = this.selectedUnit === 'All' || s.unit === this.selectedUnit;
+    return this.soldiers.filter((s) => {
+      const matchesSearch = (s.firstName + ' ' + s.lastName)
+        .toLowerCase()
+        .includes(this.searchTerm.toLowerCase());
+      const matchesUnit =
+        this.selectedUnit === 'All' || s.unit === this.selectedUnit;
       return matchesSearch && matchesUnit;
     });
   }

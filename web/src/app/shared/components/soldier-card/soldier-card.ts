@@ -1,12 +1,11 @@
 import { Component, Input } from '@angular/core';
-import { CommonModule } from '@angular/common';
-import { RouterModule } from '@angular/router';
+import { SHARED_IMPORTS } from '../../shared.imports';
 
 @Component({
   selector: 'app-soldier-card',
   standalone: true,
-  imports: [CommonModule, RouterModule],
-  templateUrl: './soldier-card.html'
+  imports: [SHARED_IMPORTS],
+  templateUrl: './soldier-card.html',
 })
 export class SoldierCard {
   @Input() soldier: any;
