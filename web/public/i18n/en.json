@@ -27,15 +27,21 @@
   },
 
   "HOME": {
-    "HERO_BADGE": "Lest We Forget",
-    "HERO_TITLE_PREFIX": "Honoring the",
-    "HERO_TITLE_HIGHLIGHT": "Guardians of Israel",
-    "HERO_SUBTITLE": "A digital sanctuary for the Border Police heroes. Read their stories, cherish their memory, and keep their flame alive.",
-    "BUTTON_FIND": "Find a Soldier",
-    "BUTTON_CANDLE": "Light a Candle ",
-    "LATEST_STORIES_TITLE": "Their Stories",
-    "LATEST_STORIES_SUBTITLE": "Recently added memorials",
-    "VIEW_ALL": "View All →"
+    "HERO_TITLE": "Honoring the Brave, Preserving the Legacy",
+    "HERO_SUBTITLE": "The official memorial site for the fallen heroes of the Israel Border Police (Magav).",
+    "HERO_CTA": "Search the Hall of Heroes",
+
+    "MISSION_TITLE": "Our Sacred Mission",
+    "MISSION_SUBTITLE": "We remember them, always.",
+    "MISSION_TEXT": "The Association for the Commemoration of the Fallen of the Border Police was established with a clear goal: to embrace the bereaved families and perpetuate the legacy of our heroes. We work tirelessly to ensure that the story of every fighter who gave their life for the security of the state is told for generations to come.",
+    "MISSION_TAGLINE": "A legacy of courage, a future of hope.",
+
+    "ACTION_SEARCH_TITLE": "Find a Soldier",
+    "ACTION_SEARCH_DESC": "Search by name or unit.",
+    "ACTION_CANDLE_TITLE": "Light a Candle",
+    "ACTION_CANDLE_DESC": "Honor their memory digitally.",
+    "ACTION_DONATE_TITLE": "Support Us",
+    "ACTION_DONATE_DESC": "Help us preserve the legacy."
   },
 
   "SEARCH": {

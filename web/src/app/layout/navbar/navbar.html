@@ -13,55 +13,58 @@
         </a>
       </div>
 
-      <div class="hidden lg:flex space-x-4 items-center">
+      <div class="hidden lg:flex gap-4 items-center"
+      [dir]="transloco.getActiveLang() === 'he' ? 'rtl' : 'ltr'">
 
-        <a routerLink="/"
-           routerLinkActive="text-primary font-bold bg-primary/10"
-           [routerLinkActiveOptions]="{exact: true}"
-           class="px-3 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary hover:bg-primary/5 hover:scale-105 transition-all duration-200">
-           {{ 'NAV.HOME' | transloco }}
-        </a>
+   <a routerLink="/"
+      routerLinkActive="text-primary font-bold bg-primary/10"
+      [routerLinkActiveOptions]="{exact: true}"
+      class="px-3 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary hover:bg-primary/5 hover:scale-105 transition-all duration-200">
+      {{ 'NAV.HOME' | transloco }}
+   </a>
 
-        <a routerLink="/search"
-           routerLinkActive="text-primary font-bold bg-primary/10"
-           class="px-3 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary hover:bg-primary/5 hover:scale-105 transition-all duration-200">
-           {{ 'NAV.HALL_OF_HEROES' | transloco }}
-        </a>
+   <a routerLink="/search"
+      routerLinkActive="text-primary font-bold bg-primary/10"
+      class="px-3 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary hover:bg-primary/5 hover:scale-105 transition-all duration-200">
+      {{ 'NAV.HALL_OF_HEROES' | transloco }}
+   </a>
 
-        <div class="relative group" (mouseleave)="closeDropdown()">
-          <button (click)="toggleDropdown()"
-                  class="flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary hover:bg-primary/5 hover:scale-105 transition-all duration-200 focus:outline-none">
-            {{ 'NAV.ASSOCIATION' | transloco }}
-            <svg class="w-4 h-4 transition-transform group-hover:rotate-180 duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-          </button>
+   <div class="relative group" (mouseleave)="closeDropdown()">
+     <button (click)="toggleDropdown()"
+             class="flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary hover:bg-primary/5 hover:scale-105 transition-all duration-200 focus:outline-none">
+       {{ 'NAV.ASSOCIATION' | transloco }}
+       <svg class="w-4 h-4 transition-transform group-hover:rotate-180 duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+     </button>
 
-          <div class="absolute top-full start-0 w-48 bg-surface border border-theme rounded-xl shadow-xl shadow-black/5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-4 group-hover:translate-y-0 z-50 overflow-hidden">
-            <div class="py-1" [dir]="transloco.getActiveLang() === 'he' ? 'rtl' : 'ltr'">
-              <a routerLink="/chairman" class="block px-4 py-2 text-sm text-muted hover:bg-primary/10 hover:text-primary transition-colors border-l-2 border-transparent hover:border-primary">
-                {{ 'NAV.CHAIRMAN' | transloco }}
-              </a>
-              <a routerLink="/activity" class="block px-4 py-2 text-sm text-muted hover:bg-primary/10 hover:text-primary transition-colors border-l-2 border-transparent hover:border-primary">
-                {{ 'NAV.ACTIVITY' | transloco }}
-              </a>
-              <a routerLink="/heritage" class="block px-4 py-2 text-sm text-muted hover:bg-primary/10 hover:text-primary transition-colors border-l-2 border-transparent hover:border-primary">
-                {{ 'NAV.HERITAGE' | transloco }}
-              </a>
-            </div>
-          </div>
-        </div>
+     <div [dir]="transloco.getActiveLang() === 'he' ? 'rtl' : 'ltr'"
+          class="absolute top-full start-0 w-48 bg-surface border border-theme rounded-xl shadow-xl shadow-black/5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-4 group-hover:translate-y-0 z-50 overflow-hidden">
+       <div class="py-1">
+         <a routerLink="/chairman" class="block px-4 py-2 text-sm text-muted hover:bg-primary/10 hover:text-primary transition-colors border-l-2 border-transparent hover:border-primary rtl:border-l-0 rtl:border-r-2">
+           {{ 'NAV.CHAIRMAN' | transloco }}
+         </a>
+         <a routerLink="/activity" class="block px-4 py-2 text-sm text-muted hover:bg-primary/10 hover:text-primary transition-colors border-l-2 border-transparent hover:border-primary rtl:border-l-0 rtl:border-r-2">
+           {{ 'NAV.ACTIVITY' | transloco }}
+         </a>
+         <a routerLink="/heritage" class="block px-4 py-2 text-sm text-muted hover:bg-primary/10 hover:text-primary transition-colors border-l-2 border-transparent hover:border-primary rtl:border-l-0 rtl:border-r-2">
+           {{ 'NAV.HERITAGE' | transloco }}
+         </a>
+       </div>
+     </div>
+   </div>
 
-        <a routerLink="/events"
-           routerLinkActive="text-primary font-bold bg-primary/10"
-           class="px-3 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary hover:bg-primary/5 hover:scale-105 transition-all duration-200">
-           {{ 'NAV.EVENTS' | transloco }}
-        </a>
+   <a routerLink="/events"
+      routerLinkActive="text-primary font-bold bg-primary/10"
+      class="px-3 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary hover:bg-primary/5 hover:scale-105 transition-all duration-200">
+      {{ 'NAV.EVENTS' | transloco }}
+   </a>
 
-        <a routerLink="/contact"
-           routerLinkActive="text-primary font-bold bg-primary/10"
-           class="px-3 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary hover:bg-primary/5 hover:scale-105 transition-all duration-200">
-           {{ 'NAV.CONTACT' | transloco }}
-        </a>
-      </div>
+   <a routerLink="/contact"
+      routerLinkActive="text-primary font-bold bg-primary/10"
+      class="px-3 py-2 rounded-lg text-sm font-medium text-muted hover:text-primary hover:bg-primary/5 hover:scale-105 transition-all duration-200">
+      {{ 'NAV.CONTACT' | transloco }}
+   </a>
+
+ </div>
 
       <div class="hidden lg:flex items-center space-x-3">
         <div class="hover:scale-110 hover:rotate-12 transition-transform duration-300">
