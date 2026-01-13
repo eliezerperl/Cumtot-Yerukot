@@ -9,7 +9,7 @@
     "ACTIVITY": "Our Activity",
     "HERITAGE": "Heritage Center",
     "CONTACT": "Contact Us",
-    "STAFF_LOGIN": "Staff Login",
+    "STAFF_LOGIN": "Login",
     "SIGN_UP": "Sign Up",
     "DONATE": "Donate"
   },
@@ -27,14 +27,10 @@
   },
 
   "HOME": {
-    "HERO_TITLE": "Honoring the Brave, Preserving the Legacy",
-    "HERO_SUBTITLE": "The official memorial site for the fallen heroes of the Israel Border Police (Magav).",
-    "HERO_CTA": "Search the Hall of Heroes",
+    "HERO_TITLE": "Title",
+    "HERO_SUBTITLE": "Subtitle",
 
-    "MISSION_TITLE": "Our Sacred Mission",
-    "MISSION_SUBTITLE": "We remember them, always.",
-    "MISSION_TEXT": "The Association for the Commemoration of the Fallen of the Border Police was established with a clear goal: to embrace the bereaved families and perpetuate the legacy of our heroes. We work tirelessly to ensure that the story of every fighter who gave their life for the security of the state is told for generations to come.",
-    "MISSION_TAGLINE": "A legacy of courage, a future of hope.",
+    "ASSOCIATION_SHORT_DESC": "The Association for the Commemoration of the Fallen of the Border Police was established to embrace bereaved families, cultivate memory, and instill the legacy of heroism for future generations.",
 
     "ACTION_SEARCH_TITLE": "Find a Soldier",
     "ACTION_SEARCH_DESC": "Search by name or unit.",
@@ -42,6 +38,17 @@
     "ACTION_CANDLE_DESC": "Honor their memory digitally.",
     "ACTION_DONATE_TITLE": "Support Us",
     "ACTION_DONATE_DESC": "Help us preserve the legacy."
+  },
+
+  "HERITAGE": {
+    "HERO_TITLE": "Honoring the Brave, Preserving the Legacy",
+    "HERO_SUBTITLE": "The official memorial site for the fallen heroes of the Israel Border Police (Magav).",
+    "HERO_CTA": "Search the Hall of Heroes",
+
+    "TITLE": "Our Sacred Mission",
+    "SUBTITLE": "We remember them, always.",
+    "TEXT": "The Association for the Commemoration of the Fallen of the Border Police was established with a clear goal: to embrace the bereaved families and perpetuate the legacy of our heroes. We work tirelessly to ensure that the story of every fighter who gave their life for the security of the state is told for generations to come.",
+    "TAGLINE": "A legacy of courage, a future of hope."
   },
 
   "SEARCH": {
@@ -56,5 +63,11 @@
 
   "SOLDIER_CARD": {
     "LIGHT_CANDLE_ACTION": "Light a Candle"
+  },
+
+  "ERRORS": {
+    "404_TITLE": "Page Not Found",
+    "404_MSG": "The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.",
+    "GO_HOME": "Go Back Home"
   }
 }

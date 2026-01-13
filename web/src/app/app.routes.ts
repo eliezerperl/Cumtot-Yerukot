@@ -21,6 +21,13 @@ export const routes: Routes = [
   //     .then(m => m.ADMIN_ROUTES)
   // },
 
-  // 3. Fallback
-  { path: '**', redirectTo: '' },
+  // =========================================================
+  // 3. FALLBACK (404)
+  // =========================================================
+  {
+    path: '**',
+    // Lazy load the 404 component from Shared
+    loadComponent: () =>
+      import('./shared/components/not-found/not-found').then((m) => m.NotFound),
+  },
 ];

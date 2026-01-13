@@ -1,0 +1,107 @@
+<div class="min-h-screen bg-main text-main transition-colors duration-700 ease-in-out">
+
+  <div class="relative w-full min-h-[600px] flex items-center justify-center overflow-hidden">
+
+    <div class="absolute inset-0 bg-gray-900">
+        <!-- <img src="images/magav-hero.jpg" alt="Background" class="w-full h-full object-cover opacity-40"> -->
+        <img src="images/placeholder.jpg" alt="Background" class="w-full h-full object-cover opacity-40">
+        <div class="absolute inset-0 bg-gradient-to-t from-main to-transparent"></div>
+    </div>
+
+    <div class="relative z-10 text-center px-4 max-w-4xl mx-auto animate-enter pb-24">
+      <div class="mb-6 flex justify-center">
+        <div class="w-20 h-20 rounded-full bg-primary/20 backdrop-blur-md flex items-center justify-center border border-primary/30 shadow-[0_0_30px_rgba(22,163,74,0.3)]">
+          <img src="images/magav.png" class="w-16 h-16 object-contain drop-shadow-lg">
+        </div>
+      </div>
+
+      <h1 class="text-4xl md:text-6xl font-extrabold text-white mb-6 drop-shadow-xl tracking-tight leading-tight">
+        {{ 'HERITAGE.HERO_TITLE' | transloco }}
+      </h1>
+
+      <p class="text-lg md:text-2xl text-gray-200 mb-10 font-medium max-w-2xl mx-auto leading-relaxed">
+        {{ 'HERITAGE.HERO_SUBTITLE' | transloco }}
+      </p>
+
+      <a routerLink="/search"
+         class="inline-flex items-center gap-3 bg-primary hover:bg-green-600 text-white text-lg font-bold px-8 py-4 rounded-full shadow-xl shadow-green-500/30 hover:shadow-green-500/50 transition-all hover:-translate-y-1 active:scale-95">
+        <span>{{ 'HERITAGE.HERO_CTA' | transloco }}</span>
+        <svg class="w-5 h-5 rtl:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-20 z-20 pb-20">
+
+    <div class="bg-surface/80 backdrop-blur-xl border border-theme rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
+
+      <div class="p-8 md:p-12 md:w-3/5 flex flex-col justify-center">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="w-12 h-1 bg-primary rounded-full"></span>
+          <span class="text-primary font-bold uppercase tracking-widest text-sm">
+            {{ 'HERITAGE.TITLE' | transloco }}
+          </span>
+        </div>
+
+        <h2 class="text-3xl md:text-4xl font-bold text-main mb-6">
+          {{ 'HERITAGE.SUBTITLE' | transloco }}
+        </h2>
+
+        <p class="text-muted text-lg leading-relaxed mb-8">
+          {{ 'HERITAGE.TEXT' | transloco }}
+        </p>
+
+        <div class="flex items-center gap-4">
+           <div class="flex -space-x-2 rtl:space-x-reverse">
+             <div class="w-10 h-10 rounded-full border-2 border-surface bg-gray-300"></div>
+             <div class="w-10 h-10 rounded-full border-2 border-surface bg-gray-400"></div>
+             <div class="w-10 h-10 rounded-full border-2 border-surface bg-gray-500 flex items-center justify-center text-xs font-bold text-white">+70</div>
+           </div>
+           <span class="text-sm font-bold text-primary italic">
+             {{ 'HERITAGE.TAGLINE' | transloco }}
+           </span>
+        </div>
+      </div>
+
+      <div class="relative md:w-2/5 min-h-[300px] md:min-h-full">
+        <img src="images/memorial-candle.jpg"
+             class="absolute inset-0 w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
+             alt="Memorial Candle"
+             onerror="this.src='images/placeholder.jpg'">
+        <div class="absolute inset-0 bg-primary/20 mix-blend-multiply"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-24">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <a routerLink="/search" class="group bg-surface border border-theme p-8 rounded-2xl hover:shadow-xl hover:border-primary/50 transition-all hover:-translate-y-1">
+        <div class="w-14 h-14 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+           <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+        </div>
+        <h3 class="text-xl font-bold text-main mb-2 group-hover:text-primary transition-colors">{{ 'HOME.ACTION_SEARCH_TITLE' | transloco }}</h3>
+        <p class="text-muted">{{ 'HOME.ACTION_SEARCH_DESC' | transloco }}</p>
+      </a>
+
+      <div class="group bg-surface border border-theme p-8 rounded-2xl hover:shadow-xl hover:border-primary/50 transition-all hover:-translate-y-1 cursor-pointer">
+        <div class="w-14 h-14 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+           <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z"></path></svg>
+        </div>
+        <h3 class="text-xl font-bold text-main mb-2 group-hover:text-primary transition-colors">{{ 'HOME.ACTION_CANDLE_TITLE' | transloco }}</h3>
+        <p class="text-muted">{{ 'HOME.ACTION_CANDLE_DESC' | transloco }}</p>
+      </div>
+
+      <div class="group bg-surface border border-theme p-8 rounded-2xl hover:shadow-xl hover:border-primary/50 transition-all hover:-translate-y-1 cursor-pointer">
+        <div class="w-14 h-14 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+           <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+        </div>
+        <h3 class="text-xl font-bold text-main mb-2 group-hover:text-primary transition-colors">{{ 'HOME.ACTION_DONATE_TITLE' | transloco }}</h3>
+        <p class="text-muted">{{ 'HOME.ACTION_DONATE_DESC' | transloco }}</p>
+      </div>
+
+    </div>
+  </div>
+
+</div>
