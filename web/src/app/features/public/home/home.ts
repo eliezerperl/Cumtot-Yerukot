@@ -11,47 +11,47 @@ import { SHARED_IMPORTS } from '../../../shared/shared.imports';
 export class Home {
 
   navItems = [
+    // 1. Info Block: About the Association
     {
-      titleKey: 'NAV.HALL_OF_HEROES',
-      descKey: 'HOME.ACTION_SEARCH_DESC',
-      link: '/search',
-      color: 'from-green-500/20' // Green gradient
-    },
-    {
-      titleKey: 'NAV.HERITAGE',
-      descKey: 'HERITAGE.TAGLINE',
-      link: '/heritage',
-      color: 'from-amber-500/20' // Orange/Gold gradient
-    },
-    {
-      titleKey: 'NAV.CHAIRMAN',
-      descKey: 'NAV.ASSOCIATION',
-      link: '/chairman',
+      titleKey: 'NAV.ASSOCIATION',
+      descKey: 'HOME.ABOUT_ASSOCIATION_DESC',
+      link: '/about',
       color: 'from-blue-500/20'
     },
+    // 2. Info Block: The Border Police (Green for Green Beret)
     {
-      titleKey: 'NAV.ACTIVITY',
-      descKey: 'NAV.ASSOCIATION',
-      link: '/activity',
+      titleKey: 'NAV.BORDER_POLICE',
+      descKey: 'HOME.BORDER_POLICE_DESC',
+      link: '/border-police',
+      color: 'from-green-500/20'
+    },
+    // 3. Info Block: Heritage & Museum
+    {
+      titleKey: 'NAV.HERITAGE',
+      descKey: 'HOME.HERITAGE_DESC',
+      link: '/heritage',
+      color: 'from-amber-500/20'
+    },
+    // 4. Sign Up
+    {
+      titleKey: 'NAV.SIGN_UP',
+      descKey: 'HOME.ACTION_SIGN_UP_DESC',
+      link: '/register',
       color: 'from-indigo-500/20'
     },
-    {
-      titleKey: 'NAV.EVENTS',
-      descKey: 'NAV.ASSOCIATION',
-      link: '/events',
-      color: 'from-pink-500/20'
-    },
-    {
-      titleKey: 'NAV.CONTACT',
-      descKey: 'FOOTER.LINK_CONTACT',
-      link: '/contact',
-      color: 'from-teal-500/20'
-    },
+    // 5. Donate to the Cause
     {
       titleKey: 'NAV.DONATE',
       descKey: 'HOME.ACTION_DONATE_DESC',
-      link: '/donate', 
+      link: '/donate',
       color: 'from-red-500/20'
+    },
+    // 6. Contact
+    {
+      titleKey: 'NAV.CONTACT',
+      descKey: 'HOME.ACTION_CONTACT_DESC',
+      link: '/contact',
+      color: 'from-teal-500/20'
     }
   ];
 

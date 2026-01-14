@@ -2,16 +2,21 @@
   "NAV": {
     "TITLE": "Magav Memorial",
     "HOME": "Home",
-    "HALL_OF_HEROES": "Hall of Heroes",
+
     "ASSOCIATION": "The Association",
-    "CHAIRMAN": "Chairman's Word",
-    "EVENTS": "Events",
     "ACTIVITY": "Our Activity",
+    "CHAIRMAN": "Chairman's Word",
+
+    "BORDER_POLICE": "Border Guard",
+
     "HERITAGE": "Heritage Center",
+    "HALL_OF_HEROES": "Hall of Heroes",
+    "EVENTS": "Events",
+
     "CONTACT": "Contact Us",
     "STAFF_LOGIN": "Login",
     "SIGN_UP": "Sign Up",
-    "DONATE": "Donate"
+    "DONATE": "Support Us"
   },
 
   "FOOTER": {
@@ -27,8 +32,8 @@
   },
 
   "HOME": {
-    "HERO_TITLE": "Title",
-    "HERO_SUBTITLE": "Subtitle",
+    "HERO_TITLE": "Border Guard Association",
+    "HERO_SUBTITLE": "The Green Berets",
 
     "ASSOCIATION_SHORT_DESC": "The Association for the Commemoration of the Fallen of the Border Police was established to embrace bereaved families, cultivate memory, and instill the legacy of heroism for future generations.",
 
@@ -36,8 +41,18 @@
     "ACTION_SEARCH_DESC": "Search by name or unit.",
     "ACTION_CANDLE_TITLE": "Light a Candle",
     "ACTION_CANDLE_DESC": "Honor their memory digitally.",
-    "ACTION_DONATE_TITLE": "Support Us",
-    "ACTION_DONATE_DESC": "Help us preserve the legacy."
+
+    "ABOUT_ASSOCIATION_DESC": "Chairman's words - News",
+
+    "BORDER_POLICE_DESC": "Information - News",
+
+    "HERITAGE_DESC": "Mueseum - Heritage - News",
+
+    "ACTION_SIGN_UP_DESC": "Join the Association",
+
+    "ACTION_DONATE_DESC": "Donate to the Associations causes",
+
+    "ACTION_CONTACT_DESC": "Email - Phone - Whatsapp"
   },
 
   "HERITAGE": {

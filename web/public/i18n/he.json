@@ -2,16 +2,20 @@
   "NAV": {
     "TITLE": "הנצחת מג״ב",
     "HOME": "דף הבית",
-    "HALL_OF_HEROES": "היכל הגבורה",
+
     "ASSOCIATION": "העמותה",
     "CHAIRMAN": "דבר ראש העמותה",
     "EVENTS": "אירועי העמותה",
     "ACTIVITY": "עשיית העמותה",
+
+    "BORDER_POLICE": "משמר הגבול",
+
     "HERITAGE": "בית מורשת",
+    "HALL_OF_HEROES": "היכל הגבורה",
     "CONTACT": "יצירת קשר",
     "STAFF_LOGIN": "כניסה",
     "SIGN_UP": "הרשמה",
-    "DONATE": "תרומה"
+    "DONATE": "תמכו בנו"
   },
 
   "FOOTER": {
@@ -27,8 +31,8 @@
   },
 
   "HOME": {
-    "HERO_TITLE": "כותרת ראשית",
-    "HERO_SUBTITLE": "כותרת משנה",
+    "HERO_TITLE": "עמותת משמר הגבול",
+    "HERO_SUBTITLE": "הכומתות הירוקות",
 
     "ASSOCIATION_SHORT_DESC": "העמותה להנצחת חללי משמר הגבול הוקמה במטרה לחבק את המשפחות השכולות, לטפח את הזיכרון ולהנחיל את מורשת הגבורה של לוחמי החיל לדורות הבאים.",
 
@@ -36,8 +40,18 @@
     "ACTION_SEARCH_DESC": "חיפוש לפי שם או יחידה.",
     "ACTION_CANDLE_TITLE": "הדלקת נר",
     "ACTION_CANDLE_DESC": "הדלקת נר זיכרון דיגיטלי.",
-    "ACTION_DONATE_TITLE": "תמכו בנו",
-    "ACTION_DONATE_DESC": "עזרו לנו לשמר את המורשת."
+
+    "ABOUT_ASSOCIATION_DESC": "יו'ר העמותה - פרסומים",
+
+    "BORDER_POLICE_DESC": "מידע - פרסומים",
+
+    "HERITAGE_DESC": "מוזיאון - הנצחה - פרסומים",
+
+    "ACTION_SIGN_UP_DESC": "הצטרפות כחבר העמותה",
+
+    "ACTION_DONATE_DESC": "תרומה לפעילות העמותה",
+
+    "ACTION_CONTACT_DESC": "מייל - טלפון - ווצאפ"
   },
 
   "HERITAGE": {
