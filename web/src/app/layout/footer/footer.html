@@ -9,25 +9,25 @@
     <div>
       <h3 class="text-lg font-bold text-main mb-4">{{ 'NAV.ASSOCIATION' | transloco }}</h3>
       <ul class="space-y-2 text-muted text-sm">
-        <li><a routerLink="/chairman" class="hover:text-primary hover:translate-x-1 transition-transform inline-block">→ {{ 'NAV.CHAIRMAN' | transloco }}</a></li>
-        <li><a routerLink="/activity" class="hover:text-primary hover:translate-x-1 transition-transform inline-block">→ {{ 'NAV.ACTIVITY' | transloco }}</a></li>
-        <li><a routerLink="/heritage" class="hover:text-primary hover:translate-x-1 transition-transform inline-block">→ {{ 'NAV.HERITAGE' | transloco }}</a></li>
-        <li><a routerLink="/events" class="hover:text-primary hover:translate-x-1 transition-transform inline-block">→ {{ 'NAV.EVENTS' | transloco }}</a></li>
+        <li><a routerLink="/association/chairman" class="hover:text-primary hover:translate-x-1 transition-transform inline-block">→ {{ 'NAV.CHAIRMAN' | transloco }}</a></li>
+        <li><a routerLink="/association/activity" class="hover:text-primary hover:translate-x-1 transition-transform inline-block">→ {{ 'NAV.ACTIVITY' | transloco }}</a></li>
+        <!-- <li><a routerLink="/heritage" class="hover:text-primary hover:translate-x-1 transition-transform inline-block">→ {{ 'NAV.HERITAGE' | transloco }}</a></li>
+        <li><a routerLink="/events" class="hover:text-primary hover:translate-x-1 transition-transform inline-block">→ {{ 'NAV.EVENTS' | transloco }}</a></li> -->
       </ul>
     </div>
 
     <div>
       <h3 class="text-lg font-bold text-main mb-4">{{ 'FOOTER.QUICK_LINKS_TITLE' | transloco }}</h3>
       <ul class="space-y-2 text-muted text-sm">
-        <li><a routerLink="/search" class="hover:text-primary hover:translate-x-1 transition-transform inline-block">→ {{ 'FOOTER.LINK_SEARCH' | transloco }}</a></li>
+        <li><a routerLink="/heritage/hall-of-heros" class="hover:text-primary hover:translate-x-1 transition-transform inline-block">→ {{ 'FOOTER.LINK_SEARCH' | transloco }}</a></li>
         <li><a href="#" class="hover:text-primary hover:translate-x-1 transition-transform inline-block">→ {{ 'FOOTER.LINK_CANDLE' | transloco }}</a></li>
         <li><a routerLink="/contact" class="hover:text-primary hover:translate-x-1 transition-transform inline-block">→ {{ 'NAV.CONTACT' | transloco }}</a></li>
       </ul>
     </div>
 
     <div class="flex flex-col items-start">
-      <h3 class="text-lg font-bold text-main mb-4">{{ 'FOOTER.SUPPORT_TITLE' | transloco }}</h3>
-      <button class="border border-primary text-primary hover:bg-primary hover:text-white px-6 py-2 rounded-lg transition-all w-full font-medium active:scale-95">
+      <h3 class="text-lg font-bold texts-main mb-4">{{ 'FOOTER.SUPPORT_TITLE' | transloco }}</h3>
+      <button routerLink="/donate" class="border border-primary text-primary hover:bg-primary hover:text-white px-6 py-2 rounded-lg transition-all w-full font-medium active:scale-95">
         {{ 'FOOTER.CONTRIBUTE_BUTTON' | transloco }}
       </button>
     </div>

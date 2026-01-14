@@ -5,13 +5,17 @@
 
     "ASSOCIATION": "העמותה",
     "CHAIRMAN": "דבר ראש העמותה",
-    "EVENTS": "אירועי העמותה",
     "ACTIVITY": "עשיית העמותה",
 
     "BORDER_POLICE": "משמר הגבול",
+    "INFO": "מידע",
 
     "HERITAGE": "בית מורשת",
     "HALL_OF_HEROES": "היכל הגבורה",
+
+    "NEWS": "פרסומים",
+    "EVENTS": "אירועים",
+
     "CONTACT": "יצירת קשר",
     "STAFF_LOGIN": "כניסה",
     "SIGN_UP": "הרשמה",

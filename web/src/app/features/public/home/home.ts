@@ -15,7 +15,7 @@ export class Home {
     {
       titleKey: 'NAV.ASSOCIATION',
       descKey: 'HOME.ABOUT_ASSOCIATION_DESC',
-      link: '/about',
+      link: '/association/activity',
       color: 'from-blue-500/20'
     },
     // 2. Info Block: The Border Police (Green for Green Beret)
@@ -36,7 +36,7 @@ export class Home {
     {
       titleKey: 'NAV.SIGN_UP',
       descKey: 'HOME.ACTION_SIGN_UP_DESC',
-      link: '/register',
+      link: '/signup',
       color: 'from-indigo-500/20'
     },
     // 5. Donate to the Cause
